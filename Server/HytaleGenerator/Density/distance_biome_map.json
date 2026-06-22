@@ -1,0 +1,125 @@
+{
+	"$NodeId":	"Cache.Density-08e00e7c-81f3-4ac9-a609-f37b68c71816",
+	"Type":	"Cache",
+	"ExportAs":	"distance_biome_map",
+	"Skip":	false,
+	"Capacity":	3,
+	"Inputs":	[{
+			"$NodeId":	"YOverride.Density-f2097963-9dbb-40fc-8286-1b7073fc2ba7",
+			"Type":	"YOverride",
+			"Skip":	false,
+			"Value":	0,
+			"Inputs":	[{
+					"$NodeId":	"FastGradientWarp.Density-80b92793-599c-4d0f-b30b-2096f3b337fa",
+					"Type":	"FastGradientWarp",
+					"Skip":	false,
+					"WarpScale":	80,
+					"WarpPersistence":	0.5,
+					"WarpLacunarity":	2,
+					"WarpOctaves":	4,
+					"WarpFactor":	80,
+					"Seed":	"A",
+					"Inputs":	[{
+							"$NodeId":	"Distance.Density-077b8c92-564b-4e34-9faa-d84ab8d02917",
+							"Type":	"Distance",
+							"Skip":	false,
+							"Curve":	{
+								"$NodeId":	"ManualCurve-5ef2db38-9d95-43c7-b487-68dfd8c6bc22",
+								"Type":	"Manual",
+								"Points":	[{
+										"$NodeId":	"CurvePoint-106ce802-9cdf-446a-910a-d8a2307a73ae",
+										"In":	0,
+										"Out":	-1
+									}, {
+										"$NodeId":	"CurvePoint-4b368c4a-ddd6-4887-a356-b8f5413f90b1",
+										"In":	350,
+										"Out":	-1
+									}, {
+										"$NodeId":	"CurvePoint-3a093e42-4d1e-4f2f-9ac9-ec2a99c9297a",
+										"In":	360,
+										"Out":	0.01
+									}, {
+										"$NodeId":	"CurvePoint-357281a3-f4e3-4fde-8555-e36eac524709",
+										"In":	390,
+										"Out":	0.49
+									}, {
+										"$NodeId":	"CurvePoint-20d9b90f-f7f1-4141-b890-c8797d87ab05",
+										"In":	400,
+										"Out":	1
+									}]
+							}
+						}]
+				}]
+		}],
+	"$NodeEditorMetadata":	{
+		"$Nodes":	{
+			"Cache.Density-08e00e7c-81f3-4ac9-a609-f37b68c71816":	{
+				"$Position":	{
+					"$x":	-3330,
+					"$y":	-9284
+				},
+				"$Title":	"[ROOT] Cache Density"
+			},
+			"YOverride.Density-f2097963-9dbb-40fc-8286-1b7073fc2ba7":	{
+				"$Position":	{
+					"$x":	-2620,
+					"$y":	-9291
+				}
+			},
+			"FastGradientWarp.Density-80b92793-599c-4d0f-b30b-2096f3b337fa":	{
+				"$Position":	{
+					"$x":	-1982,
+					"$y":	-9325
+				}
+			},
+			"Distance.Density-077b8c92-564b-4e34-9faa-d84ab8d02917":	{
+				"$Position":	{
+					"$x":	-1280,
+					"$y":	-9307
+				}
+			},
+			"ManualCurve-5ef2db38-9d95-43c7-b487-68dfd8c6bc22":	{
+				"$Position":	{
+					"$x":	-611,
+					"$y":	-9292
+				}
+			},
+			"CurvePoint-106ce802-9cdf-446a-910a-d8a2307a73ae":	{
+				"$Position":	{
+					"$x":	123,
+					"$y":	-9639
+				}
+			},
+			"CurvePoint-4b368c4a-ddd6-4887-a356-b8f5413f90b1":	{
+				"$Position":	{
+					"$x":	121,
+					"$y":	-9476
+				}
+			},
+			"CurvePoint-3a093e42-4d1e-4f2f-9ac9-ec2a99c9297a":	{
+				"$Position":	{
+					"$x":	126,
+					"$y":	-9314
+				}
+			},
+			"CurvePoint-357281a3-f4e3-4fde-8555-e36eac524709":	{
+				"$Position":	{
+					"$x":	124,
+					"$y":	-9159
+				}
+			},
+			"CurvePoint-20d9b90f-f7f1-4141-b890-c8797d87ab05":	{
+				"$Position":	{
+					"$x":	126,
+					"$y":	-8996
+				}
+			}
+		},
+		"$FloatingNodes":	[],
+		"$Links":	{
+		},
+		"$Groups":	[],
+		"$Comments":	[],
+		"$WorkspaceID":	"HytaleGenerator - Density"
+	}
+}

@@ -1,0 +1,9 @@
+{
+  "Type": "ModifyInventory",
+  "ItemToRemove": {
+    "Id": "Food_Gold_Egg",
+    "Quantity": 1,
+    "MaxDurability": 0,
+    "Durability": 0
+  }
+}

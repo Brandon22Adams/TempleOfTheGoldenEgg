@@ -1,0 +1,480 @@
+{
+	"$NodeId":	"Biome-afe8f40f-40c7-4002-99b6-5a794f62e6ff",
+	"Name":	"Egg_Cliff",
+	"Terrain":	{
+		"$NodeId":	"Terrain-398d0e07-bac3-4865-9c53-4c1f59c0f937",
+		"Type":	"DAOTerrain",
+		"Density":	{
+			"$NodeId":	"Mix.Density-1c8296a6-1fe1-4652-80dc-44b8ca3696fa",
+			"Type":	"Mix",
+			"Skip":	false,
+			"Inputs":	[{
+					"$NodeId":	"InverterDensityNode-1ef58131-8434-49fb-9768-a61498c5b8dd",
+					"Type":	"Inverter",
+					"Skip":	false,
+					"Inputs":	[{
+							"$NodeId":	"BaseHeight.Density-2c39c9f7-c6b9-4a22-89c6-3fed18a0ab89",
+							"Type":	"BaseHeight",
+							"Skip":	false,
+							"BaseHeightName":	"Base_Jungle",
+							"Distance":	true
+						}]
+				}, {
+					"$NodeId":	"InverterDensityNode-f4e53bef-f164-4860-9d6e-4ea3ff57cf6c",
+					"Type":	"Inverter",
+					"Skip":	false,
+					"Inputs":	[{
+							"$NodeId":	"BaseHeight.Density-14416662-efea-443c-9b5c-d143244551e5",
+							"Type":	"BaseHeight",
+							"Skip":	false,
+							"BaseHeightName":	"Base_Desert",
+							"Distance":	true
+						}]
+				}, {
+					"$NodeId":	"NormalizerDensityNode-b05725e0-06d4-4f17-984a-0da622db51ef",
+					"Type":	"Normalizer",
+					"Skip":	false,
+					"FromMin":	-0.5,
+					"FromMax":	1,
+					"ToMin":	0,
+					"ToMax":	0.5,
+					"Inputs":	[{
+							"$NodeId":	"ImportedDensityNode-05de101f-2179-47c9-a7d8-5c5e00638a7e",
+							"Type":	"Imported",
+							"Skip":	false,
+							"Name":	"distance_biome_map"
+						}]
+				}]
+		}
+	},
+	"MaterialProvider":	{
+		"$NodeId":	"SolidityMaterialProvider-477dd4f4-7b68-4eb4-9a06-99d220cf094a",
+		"Type":	"Solidity",
+		"Skip":	false,
+		"Solid":	{
+			"$NodeId":	"QueueMaterialProvider-f5d16b9c-aff8-41f6-ad2d-defd9f416405",
+			"Type":	"Queue",
+			"Skip":	false,
+			"Queue":	[{
+					"$NodeId":	"WeightedMaterialProvider-8e10bc74-89ad-48e5-9d93-8fcb42b21855",
+					"Type":	"Weighted",
+					"ExportAs":	"Rock_Mix",
+					"Skip":	false,
+					"SkipChance":	0,
+					"WeightedMaterials":	[{
+							"$NodeId":	"WeightedMaterial-13951c1e-19c5-407b-83a8-83bf2d0d713b",
+							"Weight":	3,
+							"Material":	{
+								"$NodeId":	"ConstantMaterialProvider-585c971d-f1ac-40e3-bb41-d3c8d5f2e31a",
+								"Type":	"Constant",
+								"Skip":	false,
+								"Material":	{
+									"$NodeId":	"Material-98582e1f-8359-447b-a928-de9d1c1438d1",
+									"Solid":	"Rock_Stone_Mossy",
+									"SolidBottomUp":	false
+								}
+							}
+						}, {
+							"$NodeId":	"WeightedMaterial-7157c688-f244-4dc2-aea8-6b3428502743",
+							"Weight":	2,
+							"Material":	{
+								"$NodeId":	"ConstantMaterialProvider-aec55c16-2be0-45bf-986a-b8dd1302a115",
+								"Type":	"Constant",
+								"Skip":	false,
+								"Material":	{
+									"$NodeId":	"Material-aa854108-4fe5-49e1-af65-380425f5396a",
+									"Solid":	"Rock_Stone",
+									"SolidBottomUp":	false
+								}
+							}
+						}, {
+							"$NodeId":	"WeightedMaterial-2807586e-5b7d-4cc0-8119-f17978ec13bd",
+							"Weight":	1,
+							"Material":	{
+								"$NodeId":	"ConstantMaterialProvider-092d907c-61ba-4c01-a40b-df6e72e87ee8",
+								"Type":	"Constant",
+								"Skip":	false,
+								"Material":	{
+									"$NodeId":	"Material-c194ef23-d5fb-49c0-9aa1-5281f0746809",
+									"Solid":	"Rock_Quartzite",
+									"SolidBottomUp":	false
+								}
+							}
+						}]
+				}]
+		},
+		"Empty":	{
+			"$NodeId":	"QueueMaterialProvider-3b5286b3-e5fb-42e0-974a-b512bd53c69b",
+			"Type":	"Queue",
+			"Skip":	false,
+			"Queue":	[{
+					"$NodeId":	"SimpleHorizontalMaterialProvider-30a9e94e-71a4-4685-9057-5b3cb3ff2e66",
+					"Type":	"SimpleHorizontal",
+					"Skip":	false,
+					"TopY":	-11,
+					"TopBaseHeight":	"Base_Jungle",
+					"BottomY":	-50,
+					"BottomBaseHeight":	"Base_Jungle",
+					"Material":	{
+						"$NodeId":	"ConstantMaterialProvider-0fbf7f89-b4c6-4ade-8990-75966c5084bf",
+						"Type":	"Constant",
+						"Skip":	false,
+						"Material":	{
+							"$NodeId":	"Material-2f9ef8a4-5534-4702-92a0-f0a142609ac8",
+							"Fluid":	"Water_Source",
+							"SolidBottomUp":	false
+						}
+					}
+				}, {
+					"$NodeId":	"ConstantMaterialProvider-9fe87d07-a68a-4646-9565-3b1ec7957f0b",
+					"Type":	"Constant",
+					"Skip":	false,
+					"Material":	{
+						"$NodeId":	"Material-83b2f0be-7e00-4d97-836d-d41f3678cdcd",
+						"Solid":	"Empty",
+						"SolidBottomUp":	false
+					}
+				}]
+		}
+	},
+	"Props":	[{
+			"$NodeId":	"Runtime-122f586f-af78-4df5-9101-6065a7956a27",
+			"Skip":	false,
+			"Runtime":	1,
+			"PropDistribution":	{
+				"$NodeId":	"Union.PropDistribution-4b99024e-d9e4-4c92-aaf9-4794e1209c44",
+				"Type":	"Union",
+				"Skip":	false,
+				"PropDistributions":	[{
+						"$NodeId":	"Imported.PropDistribution-c2591221-e5dd-445f-b07b-e69e82c293ab",
+						"Type":	"Imported",
+						"Skip":	false,
+						"Name":	"Temple"
+					}]
+			}
+		}],
+	"EnvironmentProvider":	{
+		"$NodeId":	"Constant.EnvironmentProvider-b62b54a3-cd72-408a-b927-2f2a1771e655",
+		"Type":	"Constant",
+		"Skip":	false,
+		"Environment":	"Env_GoldenEgg"
+	},
+	"TintProvider":	{
+		"$NodeId":	"DensityDelimited.TintProvider-f9640336-4710-40a0-be47-5784dd1f202d",
+		"Type":	"DensityDelimited",
+		"Skip":	false,
+		"Density":	{
+			"$NodeId":	"SimplexNoise2DDensityNode-94624a08-aa28-45b2-8737-7777463823c4",
+			"Type":	"SimplexNoise2D",
+			"Skip":	false,
+			"Lacunarity":	2,
+			"Persistence":	0.5,
+			"Octaves":	5,
+			"Scale":	125,
+			"Seed":	"A"
+		},
+		"Delimiters":	[{
+				"$NodeId":	"Delimiter.DensityDelimited.TintProvider-a02f53d7-4ee4-4b82-be23-3fb555f69a6e",
+				"Tint":	{
+					"$NodeId":	"Constant.TintProvider-50dbc38f-bfc6-408c-a1d2-311e39f81dd2",
+					"Type":	"Constant",
+					"Skip":	false,
+					"Color":	"#274F1E"
+				},
+				"Range":	{
+					"$NodeId":	"Decimal.Range-5c83fb87-a298-4699-b610-9d2c8627145e",
+					"MinInclusive":	-1,
+					"MaxExclusive":	-0.2
+				}
+			}, {
+				"$NodeId":	"Delimiter.DensityDelimited.TintProvider-3a60ec75-5a91-43ac-923f-5d817074b0f6",
+				"Tint":	{
+					"$NodeId":	"Constant.TintProvider-22711907-9157-4c04-b249-6e54362d2289",
+					"Type":	"Constant",
+					"Skip":	false,
+					"Color":	"#356B26"
+				},
+				"Range":	{
+					"$NodeId":	"Decimal.Range-02aeb319-72e4-4135-8021-8301c3002d25",
+					"MinInclusive":	-0.2,
+					"MaxExclusive":	0.2
+				}
+			}, {
+				"$NodeId":	"Delimiter.DensityDelimited.TintProvider-293e4ae8-ef0b-4c4c-bf43-b9aba0d8bad6",
+				"Tint":	{
+					"$NodeId":	"Constant.TintProvider-04b51dc9-cfd9-4eb5-ae9f-f01750fa803f",
+					"Type":	"Constant",
+					"Skip":	false,
+					"Color":	"#4A8A2F"
+				},
+				"Range":	{
+					"$NodeId":	"Decimal.Range-ab54dcc2-ba36-415a-badc-9f11b6bad290",
+					"MinInclusive":	0.2,
+					"MaxExclusive":	1
+				}
+			}]
+	},
+	"$NodeEditorMetadata":	{
+		"$Nodes":	{
+			"Biome-afe8f40f-40c7-4002-99b6-5a794f62e6ff":	{
+				"$Position":	{
+					"$x":	-3467,
+					"$y":	-4172
+				},
+				"$Title":	"[ROOT] Biome"
+			},
+			"Terrain-398d0e07-bac3-4865-9c53-4c1f59c0f937":	{
+				"$Position":	{
+					"$x":	-2583,
+					"$y":	-5118
+				}
+			},
+			"Mix.Density-1c8296a6-1fe1-4652-80dc-44b8ca3696fa":	{
+				"$Position":	{
+					"$x":	-2274,
+					"$y":	-5153
+				}
+			},
+			"InverterDensityNode-1ef58131-8434-49fb-9768-a61498c5b8dd":	{
+				"$Position":	{
+					"$x":	-1386,
+					"$y":	-5399
+				}
+			},
+			"BaseHeight.Density-2c39c9f7-c6b9-4a22-89c6-3fed18a0ab89":	{
+				"$Position":	{
+					"$x":	-720,
+					"$y":	-5412
+				}
+			},
+			"InverterDensityNode-f4e53bef-f164-4860-9d6e-4ea3ff57cf6c":	{
+				"$Position":	{
+					"$x":	-1386,
+					"$y":	-5101
+				}
+			},
+			"BaseHeight.Density-14416662-efea-443c-9b5c-d143244551e5":	{
+				"$Position":	{
+					"$x":	-730,
+					"$y":	-5122
+				}
+			},
+			"NormalizerDensityNode-b05725e0-06d4-4f17-984a-0da622db51ef":	{
+				"$Position":	{
+					"$x":	-1463,
+					"$y":	-4756
+				}
+			},
+			"ImportedDensityNode-05de101f-2179-47c9-a7d8-5c5e00638a7e":	{
+				"$Position":	{
+					"$x":	-732,
+					"$y":	-4709
+				}
+			},
+			"SolidityMaterialProvider-477dd4f4-7b68-4eb4-9a06-99d220cf094a":	{
+				"$Position":	{
+					"$x":	-2686,
+					"$y":	-4126
+				}
+			},
+			"QueueMaterialProvider-f5d16b9c-aff8-41f6-ad2d-defd9f416405":	{
+				"$Position":	{
+					"$x":	-2009,
+					"$y":	-4140
+				}
+			},
+			"WeightedMaterialProvider-8e10bc74-89ad-48e5-9d93-8fcb42b21855":	{
+				"$Position":	{
+					"$x":	-1324,
+					"$y":	-4161
+				}
+			},
+			"WeightedMaterial-13951c1e-19c5-407b-83a8-83bf2d0d713b":	{
+				"$Position":	{
+					"$x":	-572,
+					"$y":	-4238
+				}
+			},
+			"ConstantMaterialProvider-585c971d-f1ac-40e3-bb41-d3c8d5f2e31a":	{
+				"$Position":	{
+					"$x":	-108,
+					"$y":	-4283
+				}
+			},
+			"Material-98582e1f-8359-447b-a928-de9d1c1438d1":	{
+				"$Position":	{
+					"$x":	546,
+					"$y":	-4302
+				}
+			},
+			"WeightedMaterial-7157c688-f244-4dc2-aea8-6b3428502743":	{
+				"$Position":	{
+					"$x":	-576,
+					"$y":	-4080
+				}
+			},
+			"ConstantMaterialProvider-aec55c16-2be0-45bf-986a-b8dd1302a115":	{
+				"$Position":	{
+					"$x":	-123,
+					"$y":	-4102
+				}
+			},
+			"Material-aa854108-4fe5-49e1-af65-380425f5396a":	{
+				"$Position":	{
+					"$x":	541,
+					"$y":	-4108
+				}
+			},
+			"WeightedMaterial-2807586e-5b7d-4cc0-8119-f17978ec13bd":	{
+				"$Position":	{
+					"$x":	-585,
+					"$y":	-3948
+				}
+			},
+			"ConstantMaterialProvider-092d907c-61ba-4c01-a40b-df6e72e87ee8":	{
+				"$Position":	{
+					"$x":	-122,
+					"$y":	-3926
+				}
+			},
+			"Material-c194ef23-d5fb-49c0-9aa1-5281f0746809":	{
+				"$Position":	{
+					"$x":	546,
+					"$y":	-3919
+				}
+			},
+			"QueueMaterialProvider-3b5286b3-e5fb-42e0-974a-b512bd53c69b":	{
+				"$Position":	{
+					"$x":	-1934,
+					"$y":	-3263
+				}
+			},
+			"SimpleHorizontalMaterialProvider-30a9e94e-71a4-4685-9057-5b3cb3ff2e66":	{
+				"$Position":	{
+					"$x":	-1146,
+					"$y":	-3231
+				}
+			},
+			"ConstantMaterialProvider-0fbf7f89-b4c6-4ade-8990-75966c5084bf":	{
+				"$Position":	{
+					"$x":	-466,
+					"$y":	-3154
+				}
+			},
+			"Material-2f9ef8a4-5534-4702-92a0-f0a142609ac8":	{
+				"$Position":	{
+					"$x":	200,
+					"$y":	-3097
+				}
+			},
+			"ConstantMaterialProvider-9fe87d07-a68a-4646-9565-3b1ec7957f0b":	{
+				"$Position":	{
+					"$x":	-1159,
+					"$y":	-2880
+				}
+			},
+			"Material-83b2f0be-7e00-4d97-836d-d41f3678cdcd":	{
+				"$Position":	{
+					"$x":	-489,
+					"$y":	-2883
+				}
+			},
+			"Runtime-122f586f-af78-4df5-9101-6065a7956a27":	{
+				"$Position":	{
+					"$x":	-2261,
+					"$y":	-2384
+				}
+			},
+			"Union.PropDistribution-4b99024e-d9e4-4c92-aaf9-4794e1209c44":	{
+				"$Position":	{
+					"$x":	-1511,
+					"$y":	-2339
+				}
+			},
+			"Imported.PropDistribution-c2591221-e5dd-445f-b07b-e69e82c293ab":	{
+				"$Position":	{
+					"$x":	-713,
+					"$y":	-2339
+				}
+			},
+			"Constant.EnvironmentProvider-b62b54a3-cd72-408a-b927-2f2a1771e655":	{
+				"$Position":	{
+					"$x":	-2984,
+					"$y":	-1567
+				}
+			},
+			"DensityDelimited.TintProvider-f9640336-4710-40a0-be47-5784dd1f202d":	{
+				"$Position":	{
+					"$x":	-5117,
+					"$y":	-1474
+				}
+			},
+			"SimplexNoise2DDensityNode-94624a08-aa28-45b2-8737-7777463823c4":	{
+				"$Position":	{
+					"$x":	-4432,
+					"$y":	-1844
+				}
+			},
+			"Delimiter.DensityDelimited.TintProvider-a02f53d7-4ee4-4b82-be23-3fb555f69a6e":	{
+				"$Position":	{
+					"$x":	-4447,
+					"$y":	-1408
+				}
+			},
+			"Constant.TintProvider-50dbc38f-bfc6-408c-a1d2-311e39f81dd2":	{
+				"$Position":	{
+					"$x":	-4153,
+					"$y":	-1473
+				}
+			},
+			"Decimal.Range-5c83fb87-a298-4699-b610-9d2c8627145e":	{
+				"$Position":	{
+					"$x":	-4156,
+					"$y":	-1318
+				}
+			},
+			"Delimiter.DensityDelimited.TintProvider-3a60ec75-5a91-43ac-923f-5d817074b0f6":	{
+				"$Position":	{
+					"$x":	-4463,
+					"$y":	-1083
+				}
+			},
+			"Constant.TintProvider-22711907-9157-4c04-b249-6e54362d2289":	{
+				"$Position":	{
+					"$x":	-4148,
+					"$y":	-1091
+				}
+			},
+			"Decimal.Range-02aeb319-72e4-4135-8021-8301c3002d25":	{
+				"$Position":	{
+					"$x":	-4142,
+					"$y":	-935
+				}
+			},
+			"Delimiter.DensityDelimited.TintProvider-293e4ae8-ef0b-4c4c-bf43-b9aba0d8bad6":	{
+				"$Position":	{
+					"$x":	-4455,
+					"$y":	-626
+				}
+			},
+			"Constant.TintProvider-04b51dc9-cfd9-4eb5-ae9f-f01750fa803f":	{
+				"$Position":	{
+					"$x":	-4159,
+					"$y":	-633
+				}
+			},
+			"Decimal.Range-ab54dcc2-ba36-415a-badc-9f11b6bad290":	{
+				"$Position":	{
+					"$x":	-4167,
+					"$y":	-476
+				}
+			}
+		},
+		"$FloatingNodes":	[],
+		"$Links":	{
+		},
+		"$Groups":	[],
+		"$Comments":	[],
+		"$WorkspaceID":	"HytaleGenerator - Biome"
+	}
+}

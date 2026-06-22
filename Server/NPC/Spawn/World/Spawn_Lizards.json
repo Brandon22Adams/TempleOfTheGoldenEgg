@@ -1,0 +1,13 @@
+{
+  "NPCs": [
+    {
+      "Id": "Lizard_Sand",
+      "SpawnBlockSet": "Soil",
+      "Flock": "One_Or_Two",
+      "Weight": 1
+    }
+  ],
+  "Environments": [
+    "Env_GoldenEgg_Desert"
+  ]
+}

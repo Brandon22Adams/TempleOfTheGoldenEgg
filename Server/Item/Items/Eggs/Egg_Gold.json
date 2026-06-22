@@ -1,0 +1,39 @@
+{
+  "TranslationProperties": {
+    "Name": "The one and only Golden Egg!"
+  },
+  "Quality": "Legendary",
+  "Icon": "Icons/ItemsGenerated/EggGolden.png",
+  "BlockType": {
+    "Material": "Empty",
+    "DrawType": "Model",
+    "CustomModel": "Items/Eggs/Egg.blockymodel",
+    "CustomModelScale": 0.6,
+    "HitboxType": "Food_Large",
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Eggs/Golden_Egg_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#d97676",
+    "TextureComputedColor": "#B36E3E"
+  },
+  "IconProperties": {
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Scale": 0.7,
+    "Translation": [
+      0,
+      -5.4
+    ]
+  },
+  "Tags": {},
+  "MaxStack": 25,
+  "Consumable": false,
+  "DropOnDeath": true,
+  "Parent": "Egg_Template"
+}

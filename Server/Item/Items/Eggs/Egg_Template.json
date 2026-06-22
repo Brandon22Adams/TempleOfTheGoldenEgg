@@ -1,0 +1,70 @@
+{
+  "TranslationProperties": {
+    "Name": "The one and only Golden Egg",
+    "Description": "May be used to control Water"
+  },
+  "PlayerAnimationsId": "Block",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "Icon": "Icons/ItemsGenerated/EggGolden.png",
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      -1,
+      -23
+    ]
+  },
+  "BlockType": {
+    "BlockSoundSetId": "Eggsac",
+    "PhysicalMaterialId": "Metal",
+    "CustomModel": "Items/Eggs/Egg.blockymodel",
+    "CustomModelScale": 0.7,
+    "CustomModelTexture": [
+      {
+        "Texture": "Items/Eggs/Golden_Egg_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "DrawType": "Model",
+    "Flags": {},
+    "HitboxType": "Torch_Small",
+    "Opacity": "Transparent",
+    "RandomRotation": "YawStep1",
+    "Looping": true,
+    "Material": "Solid",
+    "InteractionHint": "server.interactionHints.gather",
+    "AmbientSoundEventId": "SFX_Campfire_Default_Loop",
+    "ParticleColor": "#4c3011",
+    "TextureComputedColor": "#746C5C",
+    "Gathering": {
+      "Soft": {
+        "ItemId": "Egg_Gold"
+      },
+      "Harvest": {
+        "ItemId": "Egg_Gold"
+      },
+      "UseDefaultDropWhenPlaced": true
+    },
+    "BlockParticleSetId": "Dust"
+  },
+  "Tags": {
+    "Type": [
+      "Furniture"
+    ],
+    "Family": [
+      "Crude"
+    ]
+  },
+  "Scale": 1.5,
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "Interactions": {
+    "Primary": "Block_Primary",
+    "Secondary": "Block_Secondary"
+  }
+}

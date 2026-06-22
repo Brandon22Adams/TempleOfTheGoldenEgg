@@ -1,0 +1,15 @@
+{
+  "InstanceId": "GoldenEgg",
+  "Description": {
+    "DisplayName": "Temple of the Golden Egg",
+    "FlavorText": "The Temple holds many secrets. Can you solve its mysteries and claim the Golden Egg?",
+    "ThemeColor": "#e4cf40",
+    "SplashImage": "DefaultArtwork.png",
+    "Tips": [
+      "The ancients who built this place were precise. Every stone has a purpose. Destruction was never their way.",
+      "Three seals. Three colors. The temple rememebers what they were, even when the world has forgotten.",
+      "Remember Golden Rule #3"
+    ]
+  },
+  "VoidInvasionEnabled": false
+}

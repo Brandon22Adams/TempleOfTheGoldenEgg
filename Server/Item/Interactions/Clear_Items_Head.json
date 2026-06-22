@@ -1,0 +1,9 @@
+{
+  "Type": "ModifyInventory",
+  "ItemToRemove": {
+    "Id": "New_Head",
+    "Quantity": 1,
+    "MaxDurability": 0,
+    "Durability": 0
+  }
+}

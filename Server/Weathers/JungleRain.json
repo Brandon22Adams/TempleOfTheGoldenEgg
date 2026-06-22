@@ -1,0 +1,652 @@
+{
+  "Tags": {},
+  "Stars": "Sky/Stars3.png",
+  "Moons": [
+    {
+      "Day": 0,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 1,
+      "Texture": "Sky/MoonCycle/Moon_Gibbous.png"
+    },
+    {
+      "Day": 2,
+      "Texture": "Sky/MoonCycle/Moon_Half.png"
+    },
+    {
+      "Day": 3,
+      "Texture": "Sky/MoonCycle/Moon_Crescent.png"
+    },
+    {
+      "Day": 4,
+      "Texture": "Sky/MoonCycle/Moon_New.png"
+    }
+  ],
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Twirled.png",
+      "Colors": [
+        {
+          "Hour": 3,
+          "Color": "#2a3a2acc"
+        },
+        {
+          "Hour": 5,
+          "Color": "#3a4e3adb"
+        },
+        {
+          "Hour": 7,
+          "Color": "rgba(#7a9e7a, 1)"
+        },
+        {
+          "Hour": 17,
+          "Color": "rgba(#6e9270, 0.949)"
+        },
+        {
+          "Hour": 19,
+          "Color": "#3d5a3de0"
+        },
+        {
+          "Hour": 21,
+          "Color": "#263826cc"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 1
+        }
+      ]
+    },
+    {
+      "Texture": "Sky/Clouds/Scars.png",
+      "Colors": [
+        {
+          "Hour": 3,
+          "Color": "#2a3a2acc"
+        },
+        {
+          "Hour": 5,
+          "Color": "#3a4e3adb"
+        },
+        {
+          "Hour": 7,
+          "Color": "rgba(#829e80, 1)"
+        },
+        {
+          "Hour": 17,
+          "Color": "rgba(#7a9478, 0.949)"
+        },
+        {
+          "Hour": 19,
+          "Color": "#3d5a3de0"
+        },
+        {
+          "Hour": 21,
+          "Color": "#263826cc"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 1
+        }
+      ]
+    }
+  ],
+  "SkyTopColors": [
+    {
+      "Hour": 3,
+      "Color": "#0e1a0eff"
+    },
+    {
+      "Hour": 5,
+      "Color": "#1e3020ff"
+    },
+    {
+      "Hour": 7,
+      "Color": "#3a4e3cff"
+    },
+    {
+      "Hour": 17,
+      "Color": "#3a4e3cff"
+    },
+    {
+      "Hour": 19,
+      "Color": "#1e3020ff"
+    },
+    {
+      "Hour": 21,
+      "Color": "#0e1a0eff"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 3,
+      "Color": "#1a2e1a00"
+    },
+    {
+      "Hour": 5,
+      "Color": "#2a4a2a30"
+    },
+    {
+      "Hour": 7,
+      "Color": "#3a5c3a00"
+    },
+    {
+      "Hour": 17,
+      "Color": "#3a5c3a00"
+    },
+    {
+      "Hour": 19,
+      "Color": "#2a4a2a28"
+    },
+    {
+      "Hour": 21,
+      "Color": "#1a2e1a00"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 3,
+      "Color": "#0d1a10"
+    },
+    {
+      "Hour": 4,
+      "Color": "#162a18"
+    },
+    {
+      "Hour": 5,
+      "Color": "#2a4a2e"
+    },
+    {
+      "Hour": 7,
+      "Color": "#4a7a50"
+    },
+    {
+      "Hour": 17,
+      "Color": "#4a7a50"
+    },
+    {
+      "Hour": 19,
+      "Color": "#2a4a2e"
+    },
+    {
+      "Hour": 20,
+      "Color": "#1a3020"
+    },
+    {
+      "Hour": 21,
+      "Color": "#0f1e12"
+    },
+    {
+      "Hour": 22,
+      "Color": "#0d1a10"
+    }
+  ],
+  "FogDistance": [
+    -96,
+    512
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 5,
+      "Color": "#3a5a3c"
+    },
+    {
+      "Hour": 19,
+      "Color": "#304e32"
+    },
+    {
+      "Hour": 7,
+      "Color": "#7aab7e"
+    },
+    {
+      "Hour": 17,
+      "Color": "#7aab7e"
+    }
+  ],
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 0.8
+    },
+    {
+      "Hour": 1,
+      "Value": 0.8
+    },
+    {
+      "Hour": 2,
+      "Value": 0.8
+    },
+    {
+      "Hour": 3,
+      "Value": 0.8
+    },
+    {
+      "Hour": 4,
+      "Value": 0.8
+    },
+    {
+      "Hour": 5,
+      "Value": 0.8
+    },
+    {
+      "Hour": 6,
+      "Value": 0.8
+    },
+    {
+      "Hour": 7,
+      "Value": 0.8
+    },
+    {
+      "Hour": 8,
+      "Value": 0.8
+    },
+    {
+      "Hour": 9,
+      "Value": 0.8
+    },
+    {
+      "Hour": 10,
+      "Value": 0.8
+    },
+    {
+      "Hour": 11,
+      "Value": 0.8
+    },
+    {
+      "Hour": 12,
+      "Value": 0.8
+    },
+    {
+      "Hour": 13,
+      "Value": 0.8
+    },
+    {
+      "Hour": 14,
+      "Value": 0.8
+    },
+    {
+      "Hour": 15,
+      "Value": 0.8
+    },
+    {
+      "Hour": 16,
+      "Value": 0.8
+    },
+    {
+      "Hour": 17,
+      "Value": 0.8
+    },
+    {
+      "Hour": 18,
+      "Value": 0.8
+    },
+    {
+      "Hour": 19,
+      "Value": 0.8
+    },
+    {
+      "Hour": 20,
+      "Value": 0.8
+    },
+    {
+      "Hour": 21,
+      "Value": 0.8
+    },
+    {
+      "Hour": 22,
+      "Value": 0.8
+    },
+    {
+      "Hour": 23,
+      "Value": 0.8
+    }
+  ],
+  "MoonScales": [
+    {
+      "Hour": 0,
+      "Value": 1.5
+    },
+    {
+      "Hour": 1,
+      "Value": 1.5
+    },
+    {
+      "Hour": 2,
+      "Value": 1.5
+    },
+    {
+      "Hour": 3,
+      "Value": 1.5
+    },
+    {
+      "Hour": 4,
+      "Value": 1.5
+    },
+    {
+      "Hour": 5,
+      "Value": 1.5
+    },
+    {
+      "Hour": 6,
+      "Value": 1.5
+    },
+    {
+      "Hour": 7,
+      "Value": 1.5
+    },
+    {
+      "Hour": 8,
+      "Value": 1.5
+    },
+    {
+      "Hour": 9,
+      "Value": 1.5
+    },
+    {
+      "Hour": 10,
+      "Value": 1.5
+    },
+    {
+      "Hour": 11,
+      "Value": 1.5
+    },
+    {
+      "Hour": 12,
+      "Value": 1.5
+    },
+    {
+      "Hour": 13,
+      "Value": 1.5
+    },
+    {
+      "Hour": 14,
+      "Value": 1.5
+    },
+    {
+      "Hour": 15,
+      "Value": 1.5
+    },
+    {
+      "Hour": 16,
+      "Value": 1.5
+    },
+    {
+      "Hour": 17,
+      "Value": 1.5
+    },
+    {
+      "Hour": 18,
+      "Value": 1.5
+    },
+    {
+      "Hour": 19,
+      "Value": 1.5
+    },
+    {
+      "Hour": 20,
+      "Value": 1.5
+    },
+    {
+      "Hour": 21,
+      "Value": 1.5
+    },
+    {
+      "Hour": 22,
+      "Value": 1.5
+    },
+    {
+      "Hour": 23,
+      "Value": 1.5
+    }
+  ],
+  "MoonGlowColors": [
+    {
+      "Hour": 3,
+      "Color": "#4a6e4a60"
+    },
+    {
+      "Hour": 5,
+      "Color": "#4a6e4a40"
+    },
+    {
+      "Hour": 19,
+      "Color": "#4a6e4a30"
+    }
+  ],
+  "MoonColors": [
+    {
+      "Hour": 3,
+      "Color": "rgba(#3a5e3e, 1)"
+    },
+    {
+      "Hour": 5,
+      "Color": "#6a9a6eff"
+    },
+    {
+      "Hour": 17,
+      "Color": "#7ab07eff"
+    },
+    {
+      "Hour": 19,
+      "Color": "rgba(#3a5e3e, 1)"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 7,
+      "Color": "#7a9e7ccc"
+    },
+    {
+      "Hour": 17,
+      "Color": "rgba(#7a9e7c, 0.8)"
+    },
+    {
+      "Hour": 5,
+      "Color": "#4a6e4a00"
+    },
+    {
+      "Hour": 19,
+      "Color": "#4a6e4a00"
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 0,
+      "Value": 7
+    },
+    {
+      "Hour": 1,
+      "Value": 7
+    },
+    {
+      "Hour": 2,
+      "Value": 7
+    },
+    {
+      "Hour": 3,
+      "Value": 7
+    },
+    {
+      "Hour": 4,
+      "Value": 7
+    },
+    {
+      "Hour": 5,
+      "Value": 7
+    },
+    {
+      "Hour": 6,
+      "Value": 7
+    },
+    {
+      "Hour": 7,
+      "Value": 7
+    },
+    {
+      "Hour": 8,
+      "Value": 7
+    },
+    {
+      "Hour": 9,
+      "Value": 7
+    },
+    {
+      "Hour": 10,
+      "Value": 7
+    },
+    {
+      "Hour": 11,
+      "Value": 7
+    },
+    {
+      "Hour": 12,
+      "Value": 7
+    },
+    {
+      "Hour": 13,
+      "Value": 7
+    },
+    {
+      "Hour": 14,
+      "Value": 7
+    },
+    {
+      "Hour": 15,
+      "Value": 7
+    },
+    {
+      "Hour": 16,
+      "Value": 7
+    },
+    {
+      "Hour": 17,
+      "Value": 7
+    },
+    {
+      "Hour": 18,
+      "Value": 7
+    },
+    {
+      "Hour": 19,
+      "Value": 7
+    },
+    {
+      "Hour": 20,
+      "Value": 7
+    },
+    {
+      "Hour": 21,
+      "Value": 7
+    },
+    {
+      "Hour": 22,
+      "Value": 7
+    },
+    {
+      "Hour": 23,
+      "Value": 7
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 0,
+      "Value": 0.85
+    },
+    {
+      "Hour": 1,
+      "Value": 0.85
+    },
+    {
+      "Hour": 2,
+      "Value": 0.85
+    },
+    {
+      "Hour": 3,
+      "Value": 0.85
+    },
+    {
+      "Hour": 4,
+      "Value": 0.85
+    },
+    {
+      "Hour": 5,
+      "Value": 0.85
+    },
+    {
+      "Hour": 6,
+      "Value": 0.85
+    },
+    {
+      "Hour": 7,
+      "Value": 0.85
+    },
+    {
+      "Hour": 8,
+      "Value": 0.85
+    },
+    {
+      "Hour": 9,
+      "Value": 0.85
+    },
+    {
+      "Hour": 10,
+      "Value": 0.85
+    },
+    {
+      "Hour": 11,
+      "Value": 0.85
+    },
+    {
+      "Hour": 12,
+      "Value": 0.85
+    },
+    {
+      "Hour": 13,
+      "Value": 0.85
+    },
+    {
+      "Hour": 14,
+      "Value": 0.85
+    },
+    {
+      "Hour": 15,
+      "Value": 0.85
+    },
+    {
+      "Hour": 16,
+      "Value": 0.85
+    },
+    {
+      "Hour": 17,
+      "Value": 0.85
+    },
+    {
+      "Hour": 18,
+      "Value": 0.85
+    },
+    {
+      "Hour": 19,
+      "Value": 0.85
+    },
+    {
+      "Hour": 20,
+      "Value": 0.85
+    },
+    {
+      "Hour": 21,
+      "Value": 0.85
+    },
+    {
+      "Hour": 22,
+      "Value": 0.85
+    },
+    {
+      "Hour": 23,
+      "Value": 0.85
+    }
+  ]
+}

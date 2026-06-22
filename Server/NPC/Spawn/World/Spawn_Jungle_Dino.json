@@ -1,0 +1,37 @@
+{
+  "NPCs": [
+    {
+      "Id": "Raptor_Cave",
+      "SpawnBlockSet": "Soil",
+      "Flock": "Group_Tiny",
+      "Weight": 100
+    },
+    {
+      "Id": "Archaeopteryx",
+      "SpawnBlockSet": "Soil",
+      "Flock": "One_Or_Two",
+      "Weight": 150
+    },
+    {
+      "Id": "Pterodactyl",
+      "Flock": "Group_Medium",
+      "Weight": 300,
+      "SpawnBlockSet": "Wood"
+    },
+    {
+      "Id": "Rex_Cave",
+      "SpawnBlockSet": "Soil",
+      "Flock": "Only_One",
+      "Weight": 1
+    },
+    {
+      "Id": "Trillodon",
+      "SpawnBlockSet": "Soil",
+      "Flock": "Group_Small",
+      "Weight": 300
+    }
+  ],
+  "Environments": [
+    "Env_GoldenEgg"
+  ]
+}

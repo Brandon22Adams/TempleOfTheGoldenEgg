@@ -1,0 +1,26 @@
+{
+  "Group": "Zulu333",
+  "Name": "Temple of the golden egg",
+  "Version": "1.0.0",
+  "Description": "Find the dinosaur eggs to unlock the temples secrets! Can you solve and grab the golden egg?",
+  "Authors": [
+    {
+      "Name": "Zulu333",
+      "Email": "",
+      "Url": ""
+    },
+    {
+      "Name": "Purrfectionist",
+      "Email": "",
+      "Url": "https://purrfectionist.carrd.co/"
+    }
+  ],
+  "Website": "",
+  "ServerVersion": ">=0.5.4 <0.6.0",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}

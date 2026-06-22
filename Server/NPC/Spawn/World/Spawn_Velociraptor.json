@@ -1,0 +1,31 @@
+{
+  "NPCs": [
+    {
+      "Weight": 300,
+      "SpawnBlockSet": "Soil",
+      "Id": "Velociraptor_Blue",
+      "Flock": "Pack_Small"
+    },
+    {
+      "Weight": 300,
+      "SpawnBlockSet": "Soil",
+      "Id": "Velociraptor_Green",
+      "Flock": "Pack_Small"
+    },
+    {
+      "Weight": 300,
+      "SpawnBlockSet": "Soil",
+      "Id": "Velociraptor_Orange",
+      "Flock": "Pack_Small"
+    },
+    {
+      "Weight": 300,
+      "SpawnBlockSet": "Soil",
+      "Id": "Velociraptor_Purple",
+      "Flock": "Pack_Small"
+    }
+  ],
+  "Environments": [
+    "Env_GoldenEgg"
+  ]
+}

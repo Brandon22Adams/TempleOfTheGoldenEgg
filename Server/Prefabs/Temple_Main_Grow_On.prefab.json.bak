@@ -1,0 +1,809 @@
+{
+  "version": 8,
+  "blockIdVersion": 11,
+  "anchorX": 0,
+  "anchorY": 0,
+  "anchorZ": 0,
+  "blocks": [
+    {
+      "x": -19,
+      "y": 0,
+      "z": -14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -18,
+      "y": 0,
+      "z": -14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -17,
+      "y": 0,
+      "z": -14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": -14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": -13,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": -11,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -16,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -15,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -14,
+      "y": 2,
+      "z": -13,
+      "name": "Furniture_Desert_Lantern"
+    },
+    {
+      "x": -14,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -13,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": -19,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": -18,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": -17,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": -16,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -12,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": -16,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -11,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": -16,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -10,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -16,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -13,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -11,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -9,
+      "y": 0,
+      "z": -10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -7,
+      "y": 2,
+      "z": -18,
+      "name": "Furniture_Desert_Lantern"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -19,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -18,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -17,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -16,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -13,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 1,
+      "y": 2,
+      "z": -14,
+      "name": "Furniture_Desert_Lantern"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -24,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -23,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -22,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -21,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -19,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -18,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -17,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -16,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -13,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 23,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 24,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 23,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 24,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "z": 21,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 9,
+      "y": 1,
+      "z": 22,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "z": 21,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 10,
+      "y": 1,
+      "z": 22,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 12,
+      "z": 3,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 12,
+      "z": 4,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 12,
+      "z": 9,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 12,
+      "z": 10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 8,
+      "z": 11,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 8,
+      "z": 12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 6,
+      "z": 14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 6,
+      "z": 15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 6,
+      "z": 19,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 6,
+      "z": 20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 2,
+      "z": 23,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 13,
+      "y": 2,
+      "z": 24,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 12,
+      "z": 3,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 12,
+      "z": 4,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 12,
+      "z": 9,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 12,
+      "z": 10,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 8,
+      "z": 11,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 8,
+      "z": 12,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "z": 14,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "z": 15,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "z": 19,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "z": 20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 2,
+      "z": 23,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 14,
+      "y": 2,
+      "z": 24,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 16,
+      "y": 13,
+      "z": 9,
+      "name": "Furniture_Desert_Lantern"
+    },
+    {
+      "x": 16,
+      "y": 7,
+      "z": 17,
+      "name": "Furniture_Desert_Lantern"
+    },
+    {
+      "x": 17,
+      "y": 4,
+      "z": 23,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 17,
+      "y": 4,
+      "z": 24,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 18,
+      "y": 12,
+      "z": 3,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 18,
+      "y": 5,
+      "z": 20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 18,
+      "y": 5,
+      "z": 21,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 18,
+      "y": 4,
+      "z": 23,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 18,
+      "y": 4,
+      "z": 24,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 19,
+      "y": 12,
+      "z": 2,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 19,
+      "y": 12,
+      "z": 3,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 19,
+      "y": 12,
+      "z": 4,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 19,
+      "y": 5,
+      "z": 20,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 19,
+      "y": 5,
+      "z": 21,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 20,
+      "y": 12,
+      "z": 2,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 20,
+      "y": 12,
+      "z": 3,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    },
+    {
+      "x": 20,
+      "y": 12,
+      "z": 4,
+      "name": "Plant_Moss_Block_Green",
+      "support": 15
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Wood_Banyan_Trunk.name",
+    "Description": "server.items.Wood_Banyan_Trunk.description"
+  },
+  "Parent": "Wood_Oak_Trunk",
+  "Icon": "Icons/ItemsGenerated/Wood_Banyan_Trunk.png",
+  "Categories": [
+    "Blocks.Wood"
+  ],
+  "SubCategory": "Trees",
+  "Set": "Wood_Banyan",
+  "BlockType": {
+    "Textures": [
+      {
+        "Sides": "BlockTextures/Wood_trunk_Banyan_Side.png",
+        "UpDown": "BlockTextures/Wood_trunk_Banyan_Top.png",
+        "Weight": 1
+      }
+    ],
+    "ParticleColor": "#7b5f43",
+    "TextureComputedColor": "#6E4E30",
+    "IgnoreSupportWhenPlaced": true,
+    "Gathering": {
+      "Breaking": {
+        "ItemId": "Wood_Banyan_Trunk",
+        "GatherType": "Woods",
+        "Quality": 999
+      }
+    },
+    "Support": {
+      "All": [
+        {
+          "Support": "Ignored"
+        }
+      ]
+    }
+  },
+  "ResourceTypes": [
+    {
+      "Id": "Wood_Banyan"
+    },
+    {
+      "Id": "Wood_Softwood"
+    },
+    {
+      "Id": "Wood_Softwood_Trunk"
+    },
+    {
+      "Id": "Wood_Trunk"
+    },
+    {
+      "Id": "Wood_All"
+    },
+    {
+      "Id": "Fuel"
+    },
+    {
+      "Id": "Charcoal"
+    }
+  ]
+}

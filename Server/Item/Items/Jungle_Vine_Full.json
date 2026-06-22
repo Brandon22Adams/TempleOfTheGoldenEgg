@@ -1,0 +1,92 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Deco_Rope.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Vine.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Foliage/Climbable_Vines.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Weight": 1,
+        "Texture": "Blocks/Foliage/Plants/Vine_Normal.png"
+      }
+    ],
+    "VariantRotation": "Pipe",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "ItemId": "Wood_Banyan_Trunk",
+        "GatherType": "Woods",
+        "Quality": 999
+      }
+    },
+    "BlockParticleSetId": "Dust",
+    "BlockSoundSetId": "Plant",
+    "PhysicalMaterialId": "Foliage",
+    "MovementSettings": {
+      "IsClimbable": true
+    },
+    "MaxSupportDistance": 4,
+    "Support": {
+      "Up": [
+        {
+          "FaceType": "Full"
+        },
+        {
+          "FaceType": "Jungle_Vine_Full"
+        },
+        {
+          "Support": "Ignored",
+          "FaceType": "Branch"
+        },
+        {
+          "Rotate": false,
+          "FaceType": "Branch",
+          "SelfFaceType": "Branch"
+        }
+      ],
+      "Down": [
+        {
+          "FaceType": "Full"
+        },
+        {
+          "FaceType": "Jungle_Vine_Full"
+        }
+      ],
+      "CardinalDirections": [
+        {
+          "Rotate": false,
+          "Support": "Ignored",
+          "FaceType": "Branch",
+          "SelfFaceType": "Branch"
+        }
+      ]
+    },
+    "Supporting": {
+      "Down": [
+        {
+          "FaceType": "Branch"
+        },
+        {
+          "FaceType": "Jungle_Vine_Full"
+        }
+      ]
+    },
+    "CubeShadingMode": "Flat",
+    "TextureComputedColor": "#9C834A",
+    "IgnoreSupportWhenPlaced": true
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

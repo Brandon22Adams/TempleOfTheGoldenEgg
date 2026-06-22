@@ -1,0 +1,23 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Fireflies_Slow_GS",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "Z": -10.0
+      },
+      "TotalSpawners": 2
+    },
+    {
+      "SpawnerId": "Fireflies_Random_GS",
+      "PositionOffset": {
+        "Z": -10.0
+      },
+      "TotalSpawners": 3
+    },
+    {
+      "SpawnerId": "Rain_Light",
+      "FixedRotation": true
+    }
+  ]
+}

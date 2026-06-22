@@ -1,0 +1,52 @@
+{
+  "Type": "NoiseRange",
+  "Biomes": [
+    {
+      "Biome": "Egg_Jungle",
+      "Min": -2.0,
+      "Max": 0.0
+    },
+    {
+      "Biome": "Egg_Cliff",
+      "Min": 0.0,
+      "Max": 0.5
+    },
+    {
+      "Biome": "Egg_Desert",
+      "Min": 0.5,
+      "Max": 2.0
+    }
+  ],
+  "DefaultBiome": "Egg_Desert",
+  "DefaultTransitionDistance": 60,
+  "MaxBiomeEdgeDistance": 42,
+  "Density": {
+    "Type": "Imported",
+    "Name": "distance_biome_map"
+  },
+  "SpawnPositions": {
+    "Type": "List",
+    "Positions": [
+      {
+        "X": 0,
+        "Y": 113,
+        "Z": -387
+      }
+    ]
+  },
+  "Framework": [
+    {
+      "Type": "DecimalConstants",
+      "Entries": [
+        {
+          "Name": "Base_Jungle",
+          "Value": 100
+        },
+        {
+          "Name": "Base_Desert",
+          "Value": 275
+        }
+      ]
+    }
+  ]
+}
